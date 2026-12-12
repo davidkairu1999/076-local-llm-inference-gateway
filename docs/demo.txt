@@ -1,0 +1,414 @@
+{
+  "kind": "actual independent model runtime through real loopback HTTP",
+  "status": "PASS",
+  "calls": [
+    {
+      "label": "cold",
+      "synthetic_prompt": "Write exactly three words about a blue robot.",
+      "loaded_state_before": {
+        "model": "project100-qwen076:latest",
+        "loaded": false,
+        "source": "verified owned /api/ps"
+      },
+      "status": 200,
+      "response": {
+        "model": "project100-qwen076:latest",
+        "text": "Blue robot, intelligent, autonomous.",
+        "receipt": {
+          "generated_tokens": 8,
+          "prompt_tokens": 28,
+          "load_duration_ns": 2101541792,
+          "total_duration_ns": 2514125958,
+          "done_reason": "stop",
+          "truncated": false,
+          "model": {
+            "model_id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+            "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+            "weight_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+            "quantization": "Q4_K_M",
+            "imported_model": "project100-qwen076:latest",
+            "imported_manifest_sha256": "4caa9160ff04eb708272d2363c3cafe971e40221aa078e8b5c74e095b6c90eb8",
+            "tokenizer": "Qwen2 embedded GGUF; covered by weight hash and pinned Ollama runtime"
+          },
+          "runtime": {
+            "name": "Ollama",
+            "version": "0.40.19",
+            "base_url": "http://127.0.0.1:11476",
+            "num_ctx": 2048,
+            "num_thread": 2,
+            "num_gpu": 0,
+            "seed": 76,
+            "keep_alive": "60s",
+            "max_prompt_utf8_bytes": 1600,
+            "max_output_tokens": 128
+          },
+          "configuration": {
+            "temperature": 0.0,
+            "max_tokens": 16
+          },
+          "prompt_utf8_bytes": 45,
+          "output_utf8_bytes": 36,
+          "streamed_chunks": 7,
+          "observed_seconds": 2.5268980000400916
+        },
+        "gateway": {
+          "queue_seconds": 8.033402264118195e-05,
+          "elapsed_seconds": 2.527009541983716
+        }
+      },
+      "observed_http_seconds": 2.532175875036046
+    },
+    {
+      "label": "warm",
+      "synthetic_prompt": "Write exactly three words about a green robot.",
+      "loaded_state_before": {
+        "model": "project100-qwen076:latest",
+        "loaded": true,
+        "source": "verified owned /api/ps"
+      },
+      "status": 200,
+      "response": {
+        "model": "project100-qwen076:latest",
+        "text": "Green robot, environmentally friendly, self-sustaining.",
+        "receipt": {
+          "generated_tokens": 12,
+          "prompt_tokens": 28,
+          "load_duration_ns": 850208,
+          "total_duration_ns": 276529583,
+          "done_reason": "stop",
+          "truncated": false,
+          "model": {
+            "model_id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+            "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+            "weight_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+            "quantization": "Q4_K_M",
+            "imported_model": "project100-qwen076:latest",
+            "imported_manifest_sha256": "4caa9160ff04eb708272d2363c3cafe971e40221aa078e8b5c74e095b6c90eb8",
+            "tokenizer": "Qwen2 embedded GGUF; covered by weight hash and pinned Ollama runtime"
+          },
+          "runtime": {
+            "name": "Ollama",
+            "version": "0.40.19",
+            "base_url": "http://127.0.0.1:11476",
+            "num_ctx": 2048,
+            "num_thread": 2,
+            "num_gpu": 0,
+            "seed": 76,
+            "keep_alive": "60s",
+            "max_prompt_utf8_bytes": 1600,
+            "max_output_tokens": 128
+          },
+          "configuration": {
+            "temperature": 0.0,
+            "max_tokens": 16
+          },
+          "prompt_utf8_bytes": 46,
+          "output_utf8_bytes": 55,
+          "streamed_chunks": 11,
+          "observed_seconds": 0.2892996249720454
+        },
+        "gateway": {
+          "queue_seconds": 7.987511344254017e-05,
+          "elapsed_seconds": 0.28939604107290506
+        }
+      },
+      "observed_http_seconds": 0.2912492089672014
+    },
+    {
+      "label": "stream",
+      "synthetic_prompt": "Count from one to five.",
+      "loaded_state_before": {
+        "model": "project100-qwen076:latest",
+        "loaded": true,
+        "source": "verified owned /api/ps"
+      },
+      "events": [
+        {
+          "event": "token",
+          "data": {
+            "text": "Sure"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " here"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " are"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " the"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " numbers"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " from"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " one"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " to"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " five"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": ":\n\n"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": "1"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": "2"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": "3"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": "4"
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "event": "token",
+          "data": {
+            "text": "5"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "model": "project100-qwen076:latest",
+            "receipt": {
+              "generated_tokens": 24,
+              "prompt_tokens": 25,
+              "load_duration_ns": 669500,
+              "total_duration_ns": 496271791,
+              "done_reason": "length",
+              "truncated": true,
+              "model": {
+                "model_id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+                "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+                "weight_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+                "quantization": "Q4_K_M",
+                "imported_model": "project100-qwen076:latest",
+                "imported_manifest_sha256": "4caa9160ff04eb708272d2363c3cafe971e40221aa078e8b5c74e095b6c90eb8",
+                "tokenizer": "Qwen2 embedded GGUF; covered by weight hash and pinned Ollama runtime"
+              },
+              "runtime": {
+                "name": "Ollama",
+                "version": "0.40.19",
+                "base_url": "http://127.0.0.1:11476",
+                "num_ctx": 2048,
+                "num_thread": 2,
+                "num_gpu": 0,
+                "seed": 76,
+                "keep_alive": "60s",
+                "max_prompt_utf8_bytes": 1600,
+                "max_output_tokens": 128
+              },
+              "configuration": {
+                "temperature": 0.0,
+                "max_tokens": 24
+              },
+              "prompt_utf8_bytes": 23,
+              "output_utf8_bytes": 59,
+              "streamed_chunks": 24,
+              "observed_seconds": 0.5119441660353914
+            },
+            "gateway": {
+              "queue_seconds": 0.0001591250766068697,
+              "elapsed_seconds": 0.5124231250956655
+            }
+          }
+        }
+      ],
+      "status": 200,
+      "time_to_first_text_seconds": 0.14074383303523064,
+      "text": "Sure, here are the numbers from one to five:\n\n1, 2, 3, 4, 5",
+      "observed_http_seconds": 0.5135860410518944
+    }
+  ],
+  "models": {
+    "models": [
+      {
+        "id": "project100-qwen076:latest",
+        "identity": {
+          "model_id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+          "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+          "weight_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+          "quantization": "Q4_K_M",
+          "imported_model": "project100-qwen076:latest",
+          "imported_manifest_sha256": "4caa9160ff04eb708272d2363c3cafe971e40221aa078e8b5c74e095b6c90eb8",
+          "tokenizer": "Qwen2 embedded GGUF; covered by weight hash and pinned Ollama runtime"
+        },
+        "runtime": {
+          "name": "Ollama",
+          "version": "0.40.19",
+          "base_url": "http://127.0.0.1:11476",
+          "num_ctx": 2048,
+          "num_thread": 2,
+          "num_gpu": 0,
+          "seed": 76,
+          "keep_alive": "60s",
+          "max_prompt_utf8_bytes": 1600,
+          "max_output_tokens": 128
+        }
+      }
+    ]
+  },
+  "cold_state_preparation": {
+    "before": {
+      "model": "project100-qwen076:latest",
+      "loaded": false,
+      "source": "verified owned /api/ps"
+    },
+    "after": {
+      "model": "project100-qwen076:latest",
+      "loaded": false,
+      "source": "verified owned /api/ps"
+    },
+    "verified_cold": true
+  },
+  "final_health": {
+    "status": "ready",
+    "upstream": {
+      "status": "ready",
+      "model_id": "project100-qwen076:latest",
+      "identity": {
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+        "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+        "weight_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "quantization": "Q4_K_M",
+        "imported_model": "project100-qwen076:latest",
+        "imported_manifest_sha256": "4caa9160ff04eb708272d2363c3cafe971e40221aa078e8b5c74e095b6c90eb8",
+        "tokenizer": "Qwen2 embedded GGUF; covered by weight hash and pinned Ollama runtime"
+      },
+      "runtime": {
+        "name": "Ollama",
+        "version": "0.40.19",
+        "base_url": "http://127.0.0.1:11476",
+        "num_ctx": 2048,
+        "num_thread": 2,
+        "num_gpu": 0,
+        "seed": 76,
+        "keep_alive": "60s",
+        "max_prompt_utf8_bytes": 1600,
+        "max_output_tokens": 128
+      }
+    },
+    "scheduler": {
+      "active": 0,
+      "waiting": 0,
+      "maximum_active": 1,
+      "maximum_waiting": 2
+    },
+    "counters": {
+      "received": 3,
+      "completed": 3
+    },
+    "latency": {
+      "total_seconds": 3.329410375095904,
+      "maximum_seconds": 2.5273144589737058,
+      "observations": 3
+    }
+  },
+  "cleanup": {
+    "gateway_process_exited": true,
+    "gateway_port_closed": true,
+    "temporary_files_removed": true,
+    "backend_runtime": "explicit wrapper owns backend and records shutdown"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "source_sha256": {
+    ".github/workflows/ci.yml": "76925e80fece4510720126b977a3e3ec160ae37a1dae38872c4153aa53611285",
+    ".gitignore": "031914d047f9db31009b9d492900530754199fc650bfb03579e9735ea6e4187f",
+    "MANIFEST.in": "9e713234befe015a55f27539404b62083901d4c51d39a6cbd674c450ecb042f8",
+    "llmgateway/__init__.py": "0739be13ee820c6c4a03a710f722220e17174dcf4e53a3bed7eb1043fcb69f1a",
+    "llmgateway/__main__.py": "d651791bb840fe4668a54f02a67e1cfcbcf2223bd3bc421dd4fcbfb9ecf1116e",
+    "llmgateway/api.py": "2e2b12be3d735dee31ca1e46c189b2e3e1dc42d68723e74eafccb9897d5146a3",
+    "llmgateway/demo.py": "238f03cf0a988e1d4e40d9b2556ee3df9de9aac17565044aedc35c845077e28e",
+    "llmgateway/llm-provenance.json": "eac8dc5af23615b886a6562dbba375f70714d162e4079df510540eda73ccf252",
+    "llmgateway/runtime.py": "f9cb10da98421e8051ad69499e37007d6e27f83d11f3259fc152c80d24767600",
+    "llmgateway/scheduler.py": "832b39c3c0ab25e95444045cd01ad17b3d1478229808ca6b5667f646b6df6845",
+    "llmgateway/upstream.py": "9aca5766c484dc6827334c49e2c1db4a30762a1eea69e52be8a94d9134df3175",
+    "pyproject.toml": "124eed669be3ea814b1252277a3a411159ecc3f5b60756ed9b6db9a199d3e785",
+    "requirements-dev.in": "69581b0d75faedd22b43bbf3518803087814978d94e39649116da045e0135872",
+    "requirements-dev.txt": "c86051c1b5bf3cbcceebdb4c265f6bae0a096a1400ceb27daaa1e105b4723a20",
+    "requirements-runtime.in": "0ae7a3f78476c0f65e1cd5137e4968ae8ffda32161dcd0ef25df417070b2425d",
+    "requirements-runtime.txt": "a8c4b23d1ffa14a8b8bcf9832ee8a6cb03eab1c7cf07fcfd9336c6d96bb2c4a6",
+    "scripts/ci_verify.py": "e333aa3c7a4857f34eb77279d7bb74a129fab41285574b570d1034d804c95d21",
+    "scripts/demo.py": "f5a2173f3a6e4e079f79cbca163af53c037d2ca78970db269ed9512c9b675bef",
+    "scripts/setup_runtime.py": "e33d91a7224328c8847acfef39070d3d48bf9c1f7bef02639f855976f0d48a8e",
+    "scripts/verify_wheel.py": "9fda8be039ef4bf7e53ec03647da6c70788c37ff550e475358516fda60f2a3cf",
+    "scripts/with_runtime.py": "37c8421358bf8c21615bae38362cdcf5093f5c14db04b6f070a838e49b368fc5",
+    "tests/test_api.py": "23cefd95dd5fdf3f5dcba8f551a8f32ffe26b53c818f68ec08abd4ae7bf418f4",
+    "tests/test_demo.py": "fa2c93a3a1906b7dfabe5c0f9bc01ceef98f92c153d2f58300effbe520c27396",
+    "tests/test_runtime.py": "785e5dff4f123fa737a2da5448bd151b7d6f19eeecb50056ce50f04f716d4801",
+    "tests/test_scheduler.py": "3773f5d630a99e109f2e859720a684219732a21e55506b15da4e08e3332bd5ee",
+    "tests/test_upstream.py": "e1ea984b74393866337a683b9b3b24190a5cd8f9edbf113f2721a627470304e5"
+  },
+  "status": "PASS",
+  "checks": {
+    "lint": {
+      "exit_code": 0
+    },
+    "format": {
+      "exit_code": 0
+    },
+    "tests": {
+      "exit_code": 0
+    },
+    "dependency-consistency": {
+      "exit_code": 0
+    },
+    "audit": {
+      "exit_code": 0
+    },
+    "build": {
+      "exit_code": 0
+    },
+    "installed-wheel": {
+      "exit_code": 0
+    }
+  },
+  "tests": {
+    "tests": 101,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "coverage": {
+    "covered_lines": 747,
+    "num_statements": 995,
+    "percent_covered": 72.10884353741497,
+    "percent_covered_display": "72",
+    "missing_lines": 248,
+    "excluded_lines": 0,
+    "percent_statements_covered": 75.07537688442211,
+    "percent_statements_covered_display": "75",
+    "num_branches": 328,
+    "num_partial_branches": 45,
+    "covered_branches": 207,
+    "missing_branches": 121,
+    "percent_branches_covered": 63.109756097560975,
+    "percent_branches_covered_display": "63"
+  },
+  "audit": {
+    "distributions": 54,
+    "findings": 0
+  },
+  "packaging": {
+    "status": "PASS",
+    "python": "3.12.2",
+    "platform": "macOS-26.7.4-arm64-arm-64bit",
+    "wheel_sha256": "53847fe60ba95ac1f017e4956409a2df4237fbf49f4ab0051dfb6383a9f09641",
+    "source_archive_sha256": "b7d2fb8e90a0e3fa4f91a6aef9c752314d7e80ac417eb49ab65f6c21ca707281",
+    "source_archive_contents_verified": true,
+    "imported_from_installed_environment": true,
+    "demo_passed": true,
+    "temporary_environment_removed": true
+  }
+}
